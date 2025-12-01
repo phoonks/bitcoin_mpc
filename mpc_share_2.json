@@ -1,0 +1,14 @@
+{
+  "participant_id": 2,
+  "threshold": 2,
+  "total_shares": 2,
+  "secret_share": "19c8127a1d7e74ed912ce266f739dd2526eb2ab4595b32e3ea6ac96f09c75e28",
+  "tweaked_secret_share": "19c8127a1d7e74ed912ce266f739dd2526eb2ab4595b32e3ea6ac96f09c75e28",
+  "public_key": "0274a771cf050c91e13cdcb28e6804b81d7c941e446496485d4f920301407eb3fd",
+  "tweaked_public_key": "02c7e5bc00713d0e8d999aea3c93d180fb5f6360537144a108bad96a0f6c967be1",
+  "address": "tb1pcljmcqr3858gmxv6ag7f85vqld0kxcznw9z2zz96m94q7myk00ssv80jmn",
+  "share_pub_keys": [
+    "03576e5f52c1f02b2617c0116bc19d4e9929bc63fd3de70a0dbd682db80700efa9",
+    "02c70600a66af62b730fc8d632bc62143ba53c3e4cad0e542521c419d74ff912ff"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "tx_hex": "0100000001e33f967403d73242effa855e3c07b6c93e995e2c16723b32d01c967fc4077eb20000000000ffffffff02d00700000000000022512061e4c3fd0a49b0a408c4b840e1b67708fec1dad9ccf8c3b23c99e89b3d76616ee8030000000000002251202bd185efd4e53cfd5807289044b09a12164f3f0ace4417fd4fbb5d3efaff970d00000000",
+  "sighash": "5dda8ee9ead60d60e56573eb515119c5454159e0702f1680a4b27d5bcc921091",
+  "utxo_value": 5000,
+  "pkscript": "51202bd185efd4e53cfd5807289044b09a12164f3f0ace4417fd4fbb5d3efaff970d",
+  "mpc_address": "tb1p90gctm75u5706kq89zgyfvy6zgty70c2eezp0l20hdwna7hljuxsdvks3j",
+  "recipient_address": "tb1pv8jv8lg2fxc2gzxyhpqwrdnhprlvrkkeenuv8v3un85fk0tkv9hqvssvmu",
+  "send_amount": 2000,
+  "fee": 2000,
+  "required_signers": 2
+}
